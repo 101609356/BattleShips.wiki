@@ -12,4 +12,4 @@ Gives access to the functions of the with a layout of buttons such as:
 3)Exit
 
 # **High-Score**
-The Page will Display the current high score for battleships 
+The Page will Display the current high score for battleships with users name and games played 
