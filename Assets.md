@@ -9,9 +9,9 @@
 ## Audio
 * Intro/Splash screen sound effects and music
 * Background music for main menu which can continue throughout the game
+* Clicking sound effect when player presses a button
 * Explosion sound effect to indicate a hit
 * Maybe ship alarm sound effect to indicate when large ships are one hit away from being destroyed
 * Explosion or sinking sound effect to indicate a ship has been destroyed
 * Sound effect to play when a player has lost
 * Sound effect to play when a player has won
-* Clicking sound effect when player presses a button
