@@ -3,7 +3,7 @@
 * Logo for intro/Main menu pages
 * Images for backgrounds, probably just pictures of the ocean or something like that (unless we just want solid colours)
 * Sprites for each different ship
-* Different sprites showing different levels of damage done to ships
+* Different sprites showing different numbers of hits on the ships
 * Image of explosion to indicate a hit
 * A graph showing the coordinates which the player must choose from, with different coloured dots on it showing whether there was a hit or a miss there, and no dots on coordinates that they haven't chosen.
 
