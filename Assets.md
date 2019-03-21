@@ -1,7 +1,7 @@
 # Assets Required
 ## Images
 * Logo for intro/Main menu pages
-* Images for backgrounds (unless we just want solid colours)
+* Images for backgrounds, probably just pictures of the ocean or something like that (unless we just want solid colours)
 * Sprites for each different ship
 * Different sprites showing different levels of damage done to ships
 * Image of explosion to indicate a hit
