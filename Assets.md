@@ -5,6 +5,8 @@
 * Sprites for each different ship
 * Different sprites showing different levels of damage done to ships
 * Image of explosion to indicate a hit
+* A graph showing the coordinates which the player must choose from, with different coloured dots on it showing whether there was a hit or a miss there, and no dots on coordinates that they haven't chosen.
+
 
 ## Audio
 * Intro/Splash screen sound effects and music
