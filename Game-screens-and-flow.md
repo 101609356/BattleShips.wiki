@@ -1,1 +1,1 @@
-![](https://github.com/101609356/BattleShips/blob/master/Game%20Board.jpg)
+![Here is a picture of the game board.](https://github.com/101609356/BattleShips/blob/master/Game%20Board.jpg)
