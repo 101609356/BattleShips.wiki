@@ -1,4 +1,4 @@
-# Welcome to the BattleShips wiki!
+# Home
 
 ## Team and Title Details
 Ben Pickard, 
