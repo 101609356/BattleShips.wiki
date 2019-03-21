@@ -1,6 +1,6 @@
 # Welcome to the BattleShips wiki!
 
-## # Team and Title Details
+## Team and Title Details
 Ben Pickard, 
 Brodie McCabe,
 Brock Giller, 
