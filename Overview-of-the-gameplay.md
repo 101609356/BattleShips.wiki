@@ -1,4 +1,4 @@
-# Battleships
+# Battleship
 
 ***
 
