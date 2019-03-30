@@ -1,11 +1,11 @@
-#Files List
+# Files List
 _BattleShips Directory_
 **Build.sh**
 * Compiles all project files.
 **Run.sh**
 *Runs the program
 **Clean.sh**
-*Cleans out the tmp folder and the bin folder
+* Cleans out the tmp folder and the bin folder
 _SRC FOLDER_
 **HighscoreContoller.vb**
 *Controls displaying and collecting high score data.
